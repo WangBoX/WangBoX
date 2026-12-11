@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @WangBoX
-- 👀 I’m worked for alibaba
+- 👀 I’m work for alibaba
 - ✨ AI Dev ❤️ Vibe Coding
 - 💞️ 563915318@qq.com
 
